@@ -11,9 +11,9 @@ Ingeniero en Sistemas · Chalco, Estado de México · Inglés C1</p>
 
 Desarrollo módulos para **Odoo 17, 18 y 19**, microservicios con **FastAPI** e integraciones con **N8N** y APIs externas, y despliego lo que construyo con **Docker**, **PostgreSQL** y **Microsoft Azure**.
 
-- ⚡ Desarrollé un sistema experto en Odoo 19 que **redujo en 99% el tiempo** para crear planes de trabajo.
-- 🔗 Participé en una plataforma que integra un ERP **GeneXus (SQL Server)** con **Odoo 19** y una app web y móvil.
-- 🤖 Construyo agentes con *tool-calling* y prototipos RAG con las APIs de Claude, OpenAI y Gemini.
+-  Desarrollé un sistema experto en Odoo 19 que **redujo en 99% el tiempo** para crear planes de trabajo.
+-  Participé en una plataforma que integra un ERP **GeneXus (SQL Server)** con **Odoo 19** y una app web y móvil.
+-  Construyo agentes con *tool-calling* y prototipos RAG con las APIs de Claude, OpenAI y Gemini.
 
 ## 🛠️ Stack
 
